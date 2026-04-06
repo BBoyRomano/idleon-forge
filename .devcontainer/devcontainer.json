@@ -1,0 +1,7 @@
+{
+  "name": "idleon-forge-dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "postCreateCommand": "vp install"
+}
